@@ -1,0 +1,115 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-61YEcbqzfhremfjy3KweAZhnFtb4udGmssqqkLBJSs8='; style-src 'self' 'sha256-bxQDvNAiVinKa6pXYU8ablwTBj1zKhyHYIMp7HKc5DQ='; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; frame-ancestors 'none'"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-MYfAtGi0JEi9CtEKI4BDNoaj1xzdtQIg4wF+I9NgXSQ=' 'sha256-61YEcbqzfhremfjy3KweAZhnFtb4udGmssqqkLBJSs8='; style-src 'self' 'sha256-Thg0rM6eVnKNfYAFO/iedB/weqRlapfe77RfdQ/3rFk='; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; frame-ancestors 'none'"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-MYfAtGi0JEi9CtEKI4BDNoaj1xzdtQIg4wF+I9NgXSQ=' 'sha256-mCm6iOnMxrS+Zws5HWzkHjnT+fODFkuYukvjjbBCx6o='; style-src 'self' ; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com https://qxteavtklerhgkgjujsx.supabase.co; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; frame-ancestors 'none'"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-origin"
+        }
+      ]
+    }
+  ]
+}

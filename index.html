@@ -1,0 +1,868 @@
+<!doctype html><html lang="en"><head><!-- web3pq:csp:begin --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-MYfAtGi0JEi9CtEKI4BDNoaj1xzdtQIg4wF+I9NgXSQ=' 'sha256-mCm6iOnMxrS+Zws5HWzkHjnT+fODFkuYukvjjbBCx6o='; style-src 'self' ; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com https://qxteavtklerhgkgjujsx.supabase.co; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><!-- web3pq:csp:end --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="index, follow"><link rel="canonical" href="https://furqyu.github.io/atlastech/">
+<title>AtlasTech | Web Development, AI Agents, Cybersecurity & Web3</title>
+<meta name="description" content="AtlasTech builds websites, apps, SaaS, AI agents, cybersecurity and Web3 projects end to end, from design to launch, hosting and support. Based in Blackburn, UK.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AtlasTech"><meta property="og:title" content="AtlasTech | Web Development, AI Agents, Cybersecurity & Web3"><meta property="og:description" content="AtlasTech builds websites, apps, SaaS, AI agents, cybersecurity and Web3 projects end to end, from design to launch, hosting and support. Based in Blackburn, UK."><meta property="og:url" content="https://furqyu.github.io/atlastech/"><meta property="og:image" content="https://furqyu.github.io/atlastech/assets/poster.webp"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AtlasTech | Web Development, AI Agents, Cybersecurity & Web3"><meta name="twitter:description" content="AtlasTech builds websites, apps, SaaS, AI agents, cybersecurity and Web3 projects end to end, from design to launch, hosting and support. Based in Blackburn, UK."><meta name="twitter:image" content="https://furqyu.github.io/atlastech/assets/poster.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://furqyu.github.io/atlastech/#organization","name":"AtlasTech","url":"https://furqyu.github.io/atlastech/","description":"AtlasTech is a development company that builds websites, apps, SaaS, AI agents, cybersecurity and Web3 projects end to end.","logo":"https://furqyu.github.io/atlastech/assets/v3/hero-face-640.webp","image":"https://furqyu.github.io/atlastech/assets/poster.webp","email":"kdyke24j@mail.grokbot.com","founder":{"@type":"Person","name":"Furqaan Mubarak"},"address":{"@type":"PostalAddress","addressLocality":"Blackburn","addressRegion":"Lancashire","addressCountry":"GB"},"areaServed":[{"@type":"City","name":"Blackburn"},{"@type":"Country","name":"United Kingdom"},{"@type":"Place","name":"Worldwide"}],"knowsAbout":["Web development","Scroll-animated websites","Mobile apps","SaaS development","AI agents and automation","Cybersecurity","Web3 development","E-commerce","Cloud and DevOps"]},{"@type":"WebSite","@id":"https://furqyu.github.io/atlastech/#website","url":"https://furqyu.github.io/atlastech/","name":"AtlasTech","publisher":{"@id":"https://furqyu.github.io/atlastech/#organization"},"inLanguage":"en"}]}</script><link rel="icon" href="data:,">
+<link rel="preload" as="image" href="assets/frames/d/0001.webp" media="(min-width:701px)"><link rel="preload" as="image" href="assets/frames/m/0001.webp" media="(max-width:700px)">
+<link rel="preload" as="image" href="assets/v3/hero-face-640.webp" imagesrcset="assets/v3/hero-face-420.webp 420w, assets/v3/hero-face-640.webp 640w" imagesizes="(max-width:700px) 180px, min(30vw, 420px)">
+<link rel="stylesheet" href="v3/app.css" integrity="sha384-CoZZNr6lCFmatORuwNymkjgzXN5WVrT1HMY4OSIo5BLrRGNVtmlTuTfPgbgOmfXw">
+<!-- web3pq:head:begin --><link rel="stylesheet" href="web3pq/web3pq.css" integrity="sha384-Xv+Z5lPh13J3djEd9XasXGukxoEX9y9ieCcQfjeIIR74QZfPsTpAiK8tldwk0HWv"><!-- web3pq:head:end --></head>
+<body>
+<div class="film" aria-hidden="true"><canvas id="film" class="ss-frames"></canvas><div class="shade"></div></div>
+<div class="progress" aria-hidden="true"></div>
+<header>
+  <div class="identity">
+    <a class="logo" href="#top" aria-label="AtlasTech home">
+      <svg viewBox="0 0 40 36" aria-hidden="true">
+        <defs><linearGradient id="spectrum" x1="0" x2="1" y1="0" y2="0.7">
+          <stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#c4b5fd"/>
+        </linearGradient></defs>
+        <path fill="url(#spectrum)" d="M0 33 17 3h6l-5 9L6.5 33zm11 0 9-16 3.3 5.8L17.6 33zm10.9-18.9L25.2 8 40 33h-7z"/>
+      </svg>AtlasTech</a>
+    <span class="hdr-note">AI-generated visuals</span>
+  </div>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><ul id="navlist"><li><a href="#services">Services</a></li><li><a href="#security">Security</a></li><li><a href="#team">Team</a></li><li><a href="#work">Work</a></li><li><a href="#prompts">Prompts</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#deposit">Deposit</a></li><li><a data-cta href="#contact">Contact</a></li></ul></nav>
+</header>
+<ol class="chap" aria-hidden="true"></ol>
+<button class="orbit-progress" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="2">
+    <circle cx="28" cy="28" r="24" stroke="#364860"/>
+    <defs>
+      <radialGradient id="cyan-halo" r="100%">
+        <stop offset=".25" stop-color="#22d3ee" stop-opacity=".68"/>
+        <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="violet-halo" r="100%">
+        <stop offset=".25" stop-color="#a78bfa" stop-opacity=".68"/>
+        <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <g transform="rotate(-90 28 28)" stroke-dasharray="1" stroke-dashoffset="1" stroke="url(#spectrum)">
+      <circle cx="28" cy="28" r="24" pathLength="1" stroke-width="6" opacity=".18"/>
+      <circle id="orbit-arc" class="arc" cx="28" cy="28" r="24" pathLength="1"/>
+    </g>
+    <path d="M20 28l8-8 8 8m-8-7v15" stroke="#eef3fb"/>
+  </svg>
+  <svg class="orbit-dot" viewBox="0 0 56 56" aria-hidden="true">
+    <circle class="orbiter" cx="28" cy="4" r="3" fill="#b7f6ff"/>
+  </svg>
+</button>
+<main id="top">
+<section class="scene" id="hero" data-scene>
+  <div class="card">
+    <div class="frequency-window" aria-hidden="true">
+    <svg class="frequency" viewBox="0 0 220 168" fill="none" aria-hidden="true" stroke="url(#spectrum)">
+      <defs>
+        <path id="waveform" d="M0 125 C74 160 92 3 136 40 S186 150 230 16"/>
+        <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+          <stop stop-color="#7dd3fc" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/>
+          <stop offset=".8" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/>
+        </linearGradient>
+      </defs>
+      <g stroke="url(#signal)">
+        <use href="#waveform" transform="rotate(-16 165 76)"/>
+        <use href="#waveform" transform="rotate(-14 165 76)"/>
+        <use href="#waveform" transform="rotate(-12 165 76)"/>
+        <use href="#waveform" transform="rotate(-10 165 76)"/>
+        <use href="#waveform" transform="rotate(-8 165 76)"/>
+        <use href="#waveform" transform="rotate(-6 165 76)"/>
+        <use href="#waveform" transform="rotate(-4 165 76)"/>
+        <use href="#waveform" transform="rotate(-2 165 76)"/>
+        <use href="#waveform" transform="rotate(0 165 76)"/>
+        <use href="#waveform" transform="rotate(2 165 76)"/>
+        <use href="#waveform" transform="rotate(4 165 76)"/>
+        <use href="#waveform" transform="rotate(6 165 76)"/>
+        <use href="#waveform" transform="rotate(8 165 76)"/>
+        <use href="#waveform" transform="rotate(10 165 76)"/>
+        <use href="#waveform" transform="rotate(12 165 76)"/>
+        <use href="#waveform" transform="rotate(14 165 76)"/>
+        <use href="#waveform" transform="rotate(16 165 76)"/>
+      </g>
+    </svg>
+    </div>
+    <p class="eyebrow">AtlasTech · Developers for everything</p>
+    <h1 aria-label="We build everything. You just bring the idea.">We build <em>everything.</em> <span class="idea">You just bring the idea.</span></h1>
+    <p class="lead">Websites, apps, SaaS, AI agents, cybersecurity, Web3, <span class="nowrap">e-commerce</span>, automation and branding — AtlasTech handles idea, design, build, launch, hosting and ongoing support.</p>
+    <div class="row">
+      <a class="cta" data-cta href="#contact">Start a project <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <a class="ghost" data-cta href="#automation">Explore <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+  </div>
+  <div class="portrait">
+    <div class="gimbal">
+      <div class="lens" id="robot" data-mood="idle">
+        <img src="assets/v3/hero-face-640.webp" srcset="assets/v3/hero-face-420.webp 420w, assets/v3/hero-face-640.webp 640w" sizes="(max-width:700px) 180px, min(30vw, 420px)" alt="AI-generated digital robot head with glowing eyes (illustration)" width="640" height="640" fetchpriority="high" decoding="async">
+        <span class="eye" data-eye="left"><span class="pupil"></span><span class="lid"></span></span>
+        <span class="eye" data-eye="right"><span class="pupil"></span><span class="lid"></span></span>
+        <div class="sweep" aria-hidden="true"></div>
+        <svg class="rim" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="url(#spectrum)">
+          <circle cx="210" cy="210" r="208" stroke-width="2"/>
+          <circle cx="210" cy="210" r="201" stroke-dasharray="1 6" stroke-width="5"/>
+          <circle cx="210" cy="210" r="201" stroke-width="5" stroke-dasharray="95 9 13 516"/>
+          <circle cx="210" cy="210" r="193" stroke-dasharray="180 124 3 9"/>
+        </svg>
+      </div>
+      <svg class="trajectory" viewBox="-250 -250 500 500" fill="none" aria-hidden="true">
+        <g transform="rotate(-28)">
+          <ellipse rx="246" ry="169" stroke="#7dd3fc" stroke-width="9" stroke-opacity=".08"/>
+          <ellipse rx="246" ry="169" stroke="#7dd3fc" stroke-width="4" stroke-opacity=".14"/>
+          <ellipse rx="246" ry="169" stroke="url(#spectrum)" stroke-opacity=".52"/>
+          <ellipse rx="246" ry="169" stroke="url(#spectrum)" stroke-width="2" stroke-dasharray="26 20 3 12 3 600"/>
+          <path d="M-246 -9v18m-9-9h18M246 -9v18m-9-9h18" stroke="#e9faff"/>
+          <circle cx="246" r="3" fill="#fff"/><circle cx="-246" r="3" fill="#fff"/>
+        </g>
+      </svg>
+      <svg class="beacon" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="beacon-halo">
+            <stop offset=".89" stop-color="#22d3ee" stop-opacity="0"/>
+            <stop offset=".94" stop-color="#22d3ee" stop-opacity=".19"/>
+            <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="200" fill="url(#beacon-halo)"/>
+        <circle cx="200" cy="200" r="188" stroke="url(#spectrum)" stroke-dasharray="66 7 4 6 4 503.62" stroke-width="4"/>
+        <circle cx="200" cy="200" r="194" stroke="#bdf6ff" stroke-dasharray="1 11.19" stroke-width="3"/>
+        <path d="M388 193v14m-7-7h14M12 193v14m-7-7h14" stroke="#fff" stroke-width="2"/>
+      </svg>
+      <div class="orbit" aria-hidden="true"><div class="satellites"><i></i><i></i><i></i><i></i></div></div>
+      <svg class="sights" viewBox="0 0 480 480" fill="none" aria-hidden="true">
+        <path d="M3 240h25m424 0h25M240 3v25m0 424v25"/>
+        <path d="M58 86V67h19m326 0h19v19M58 394v19h19m326 0h19v-19"/>
+      </svg>
+    </div>
+    <button class="motion-enable" type="button" hidden>Enable motion</button>
+  </div>
+</section>
+
+<section class="scene r" id="manifesto" data-scene>
+  <div class="card">
+    <p class="eyebrow">Manifesto <svg class="morph" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="url(#spectrum)" stroke-width="1.5">
+      <path d="M32 3 Q53 4 56 20 Q65 34 54 49 Q46 61 32 61 Q14 63 8 47 Q1 34 8 19 Q14 4 32 3Z"/>
+      <path d="M32 13 Q46 10 49 23 Q55 33 47 42 Q44 53 32 51 Q18 52 16 42 Q11 33 15 23 Q19 13 32 13Z"/>
+      <circle cx="32" cy="32" r="4" fill="#7dd3fc"/>
+    </svg></p>
+    <h2 aria-label="Hand it over. We handle the rest.">Hand it over. <em>We handle the rest.</em></h2>
+    <p>Bring us a sketch, a problem or a plan. We shape the brand, build the product and launch with your approval. We stay on to host it, support it and improve it.</p>
+    <a class="ghost" data-cta href="#handled">See how it works</a>
+  </div>
+</section>
+
+<section class="scene" id="automation" data-scene>
+  <div class="card">
+    <p class="eyebrow">How an automation runs</p>
+    <h2>AI automations that run your business</h2>
+    <svg class="flow" viewBox="0 0 360 254" role="img" aria-labelledby="flow-description">
+      <title id="flow-description">An enquiry, order or booking triggers an AI agent to choose an action and return a result.</title>
+      <g class="wires" fill="none" stroke="#7dd3fc" stroke-width="2">
+        <path pathLength="1" d="M180 42v23"/>
+        <path pathLength="1" d="M180 102v14q0 9-10 9H58q-10 0-10 10v21"/>
+        <path pathLength="1" d="M180 102v54"/>
+        <path pathLength="1" d="M180 102v14q0 9 10 9h96q10 0 10 10v21"/>
+        <path pathLength="1" d="M48 178v12q0 10 10 10h112q10 0 10 10v10"/>
+        <path pathLength="1" d="M180 178v42"/>
+        <path pathLength="1" d="M296 178v12q0 10-10 10H190q-10 0-10 10v10"/>
+      </g>
+      <circle class="packet" r="4" fill="#fff" stroke="url(#cyan-halo)" stroke-width="10" paint-order="stroke"/>
+      <g class="flow-node">
+        <use class="node-light" href="#trigger-box" opacity="0"/>
+        <rect id="trigger-box" x="8" y="4" width="344" height="42" rx="13"/>
+        <path d="M30 13l-9 14h9l-2 10 11-15h-9l3-9Z" fill="#7dd3fc"/>
+        <text x="47" y="30">Trigger</text><text class="detail" x="118" y="30">New enquiry / order / booking</text>
+      </g>
+      <g class="flow-node agent-node">
+        <use class="node-light" href="#agent-box" opacity="0"/>
+        <rect id="agent-box" x="29" y="62" width="302" height="43" rx="14"/>
+        <path d="M52 70Q52 83 40 83Q52 83 52 96Q52 83 64 83Q52 83 52 70" fill="#ded4ff"/>
+        <text x="71" y="89">AI agent</text><text class="detail" x="150" y="89">understands, decides</text>
+      </g>
+      <g class="flow-node" text-anchor="middle">
+        <g class="node-light" opacity="0">
+          <use href="#action-box"/><use href="#reply-box"/><use href="#crm-box"/><use href="#book-box"/>
+        </g>
+        <rect id="action-box" x="132" y="114" width="96" height="24" rx="12"/>
+        <text x="180" y="132">Actions</text>
+        <rect id="reply-box" x="4" y="149" width="88" height="35" rx="11"/>
+        <rect id="crm-box" x="100" y="149" width="127" height="35" rx="11"/>
+        <rect id="book-box" x="235" y="149" width="121" height="35" rx="11"/>
+        <text x="48" y="172">Reply</text><text x="164" y="172">Update CRM</text><text x="296" y="172">Book / invoice</text>
+      </g>
+      <g class="flow-node">
+        <use class="node-light" href="#result-box" opacity="0"/>
+        <rect id="result-box" x="30" y="213" width="300" height="37" rx="13"/>
+        <path d="M45 231l6 6 11-12" fill="none" stroke="#87f5ff" stroke-width="3"/>
+        <text x="72" y="237">Result</text><text class="detail" x="141" y="237">Done in seconds, 24/7</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="scene r" id="services" data-scene>
+  <div class="card">
+    <p class="eyebrow">Services</p><h2>What we build</h2>
+    <ul class="services-grid">
+      <li><a href="#websites">Websites</a></li>
+      <li><a href="#mobile">Mobile apps <small>iOS/Android</small></a></li>
+      <li><a href="#saas">SaaS products</a></li>
+      <li><a href="#agents">AI agents &amp; automation <small>AI receptionists</small></a></li>
+      <li><a href="#cyber">Cybersecurity</a></li>
+      <li><a href="#web3">Web3 <small>Smart contracts and wallet connect</small></a></li>
+      <li><a href="#commerce">E-commerce</a></li>
+      <li><a href="#automation">Business automation</a></li>
+      <li><a href="#handled">Branding &amp; design</a></li>
+      <li><a href="#cloud">Cloud, hosting &amp; DevOps</a></li>
+    </ul>
+    <p class="eyebrow">Service 01</p>
+    <h3 id="saas" tabindex="-1">SaaS product development</h3>
+    <p>We build subscription products with onboarding, billing and dashboards for each customer account.</p>
+    <div class="dashboard stage" aria-hidden="true">
+      <div class="bars"><i></i><i></i><i></i></div>
+      <svg viewBox="0 0 220 76" fill="none">
+        <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#7dd3fc" stop-opacity=".32"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></linearGradient></defs>
+        <path class="area" fill="url(#wash)" d="M4 64 30 44 52 52 85 27 108 38 130 31 147 36 172 16 187 22 214 6V76H4Z"/>
+        <path class="trace" stroke="url(#spectrum)" stroke-width="2.5" pathLength="1" stroke-dasharray="1" d="M4 64 30 44 52 52 85 27 108 38 130 31 147 36 172 16 187 22 214 6"/>
+        <circle cx="214" cy="6" r="4" fill="#c4b5fd"/>
+      </svg>
+    </div>
+    <div class="gallery">
+      <figure class="media">
+        <img src="assets/v3/owner-phone-960.webp" loading="lazy" decoding="async" width="960" height="640" alt="Holographic phone showing an online shop website">
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+      <figure class="media">
+        <img src="assets/v3/cafe-owner-960.webp" loading="lazy" decoding="async" width="960" height="640" alt="Holographic dashboard showing incoming online orders">
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="constellation" data-scene>
+  <div class="card">
+    <p class="eyebrow">Service map</p>
+    <h2>Everything we build</h2>
+    <svg class="star-map" viewBox="0 0 360 260" aria-label="Explore AtlasTech services">
+      <g fill="none" stroke="#495f88" aria-hidden="true">
+        <path d="M114 13H246L309 62 318 123 298 181 251 228H117L61 181 32 123 48 62Z" stroke-dasharray="2 6"/>
+        <ellipse cx="180" cy="125" rx="106" ry="79" transform="rotate(-21 180 125)" stroke-opacity=".55"/>
+        <g class="spokes" stroke="url(#spectrum)" stroke-width="1.4">
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L114 13"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L246 13"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L48 62"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L309 62"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L32 123"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L318 123"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L61 181"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L298 181"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L117 228"/>
+          <path pathLength="1" stroke-dasharray="1" d="M180 125L251 228"/>
+        </g>
+      </g>
+      <defs>
+        <radialGradient id="core-glow">
+          <stop offset=".72" stop-color="#7c3aed" stop-opacity=".28"/>
+          <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g class="core">
+        <circle cx="180" cy="125" r="78" fill="url(#core-glow)"/>
+        <circle cx="180" cy="125" r="59" fill="#0b1229" stroke="url(#spectrum)" stroke-dasharray="2 5"/>
+        <path d="M180 71L228 98V152L180 179 132 152V98Z" fill="url(#wash)" stroke="url(#spectrum)"/>
+        <path d="M167 114l13-24 13 24h-5l-8-15-8 15Zm10 0 3-6 3 6Z" fill="url(#spectrum)"/>
+        <text x="180" y="140">AtlasTech</text>
+      </g>
+      <a class="star" href="#websites" transform="translate(114 13)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">Websites</text>
+      </a>
+      <a class="star" href="#mobile" transform="translate(246 13)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">Mobile apps</text>
+      </a>
+      <a class="star" href="#saas" transform="translate(48 62)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">SaaS</text>
+      </a>
+      <a class="star" href="#agents" transform="translate(309 62)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">AI agents</text>
+      </a>
+      <a class="star" href="#web3" transform="translate(32 123)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">Web3</text>
+      </a>
+      <a class="star" href="#services" transform="translate(318 123)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">Branding</text>
+      </a>
+      <a class="star" href="#automation" transform="translate(61 181)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">Automation</text>
+      </a>
+      <a class="star" href="#commerce" transform="translate(298 181)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">E-commerce</text>
+      </a>
+      <a class="star" href="#cyber" transform="translate(117 228)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">Cybersecurity</text>
+      </a>
+      <a class="star" href="#cloud" transform="translate(251 228)">
+        <rect x="-42" y="-10" width="84" height="42" fill="transparent"/>
+        <circle r="9"/><circle r="4"/><text y="26">Cloud &amp; hosting</text>
+      </a>
+    </svg>
+  </div>
+</section>
+
+<section class="scene r" id="handled" data-scene>
+  <div class="card">
+    <p class="eyebrow">From start to finish</p>
+    <h2>Everything, handled</h2>
+    <div class="roadmap">
+      <svg viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M8 0V100" stroke="#425571" stroke-width="2"/>
+        <path class="route" d="M8 0V100" pathLength="1" stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="1"/>
+      </svg>
+      <ol>
+        <li><b>Idea</b> You tell us the goal.</li>
+        <li><b>Design</b> We shape the brand and UX.</li>
+        <li><b>Build</b> We develop and test.</li>
+        <li><b>Launch</b> Live on your approval. We host it.</li>
+        <li><b>Grow</b> We support, update and improve it.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="exploded" data-scene>
+  <div class="card">
+    <p class="eyebrow">Inside the build</p>
+    <h2>Exploded view</h2>
+    <div class="device">
+      <div class="stack" aria-hidden="true">
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="layer">
+          <svg class="signals" viewBox="0 0 150 100" fill="none" stroke="currentColor" stroke-width="2">
+            <use href="#signal-a" stroke-width="7" opacity=".18"/>
+            <use href="#signal-b" stroke-width="7" opacity=".18"/>
+            <path id="signal-a" d="M4 23H36L62 49H92L110 31H148M12 88H43L70 61H103L131 89H147"/>
+            <path id="signal-b" d="M10 65H31L45 51M53 5V18L71 36H87L113 10H145M69 97V89L89 69H99"/>
+          </svg>
+        </div>
+      </div>
+      <ol class="layer-labels">
+        <li>Design</li><li>Front end</li><li>Back end</li><li>AI</li><li>Security</li><li>Hosting</li>
+      </ol>
+    </div>
+    <p>Every layer, built and handled by AtlasTech.</p>
+  </div>
+</section>
+
+<section class="scene r" id="cyber" data-scene>
+  <div class="card">
+    <p class="eyebrow">Service 02</p><h2>Cybersecurity</h2>
+    <p>We audit code and cloud settings, prioritise fixes and harden access controls.</p>
+    <div class="stage audit" aria-hidden="true">
+      <svg viewBox="0 0 300 90" fill="none" stroke="url(#spectrum)">
+        <g opacity=".65"><path d="M4 29h55l15 16h46m-87 17h56l16-17M296 29h-55l-15 16h-46m87 17h-56l-16-17"/>
+        <circle cx="29" cy="62" r="3"/><circle cx="271" cy="62" r="3"/></g>
+        <g class="shield" stroke-width="2.5" stroke-linejoin="round">
+          <path fill="url(#wash)" d="M150 7 120 19v22Q120 66 150 82Q180 66 180 41V19Z"/>
+          <path d="m137 43 9 9 17-19" stroke-width="4"/>
+        </g>
+      </svg>
+    </div>
+    <div class="scanner" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="scene" id="websites" data-scene>
+  <div class="card">
+    <p class="eyebrow">Service 03</p><h2>Websites &amp; scroll-film sites</h2>
+    <p>We build responsive websites where a scroll can take visitors from a beach at dawn to a room with a view.</p>
+    <div class="strip" aria-hidden="true"><div class="reel">
+      <img src="assets/work/kenya-bay.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <img src="assets/work/sai-rock.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <img src="assets/work/spa-by-florence-diani.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <img src="assets/work/evergreen-house-nyali.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+    </div></div>
+    <div class="gallery">
+      <figure class="media">
+        <img src="assets/v3/devices-websites-960.webp" loading="lazy" decoding="async" width="960" height="640" alt="Phone, tablet and laptop showing modern websites">
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+      <figure class="media">
+        <video class="clip" muted playsinline loop preload="none" poster="assets/v3/hotel-reception-poster.webp" width="1080" height="720" aria-label="Tablet showing a hotel booking website"><source src="assets/v3/hotel-reception-720.mp4" type="video/mp4"></video>
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene r" id="mobile" data-scene>
+  <div class="card">
+    <p class="eyebrow">Service 04</p><h2>Mobile apps</h2>
+    <p>We design and build iOS and Android apps that keep working when the connection drops.</p>
+    <div class="stage handset" aria-hidden="true">
+      <span>iOS</span><div class="phone"><div class="screen"><i></i></div></div><span>Android</span>
+    </div>
+    <div class="gallery">
+      <figure class="media">
+        <img src="assets/v3/developer-laptop-960.webp" loading="lazy" decoding="async" width="960" height="640" alt="Laptop with a glowing code editor and floating code panels">
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+      <figure class="media">
+        <video class="clip" muted playsinline loop preload="none" poster="assets/v3/owner-phone-poster.webp" width="1080" height="720" aria-label="Holographic phone scrolling a shop website"><source src="assets/v3/owner-phone-720.mp4" type="video/mp4"></video>
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="agents" data-scene>
+  <div class="card">
+    <p class="eyebrow">Service 05</p><h2>AI agents &amp; automation</h2>
+    <p>AI receptionists answer calls, check availability and pass complex requests to your team.</p>
+    <div class="chat" aria-label="Illustrative AI receptionist conversation">
+      <p>Any openings tomorrow?</p>
+      <p><b>AI receptionist</b> · Would 10 am work?</p>
+      <p>Perfect, thank you.</p>
+    </div>
+    <h3 id="commerce" tabindex="-1">E-commerce &amp; business automation</h3>
+    <p>We connect your storefront to stock, orders and customer updates.</p>
+    <div class="gallery">
+      <figure class="media">
+        <img src="assets/v3/hotel-reception-960.webp" loading="lazy" decoding="async" width="960" height="640" alt="3D tablet showing a hotel booking website">
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+      <figure class="media">
+        <video class="clip" muted playsinline loop preload="none" poster="assets/v3/cafe-orders-poster.webp" width="1080" height="720" aria-label="Order dashboard with new orders arriving"><source src="assets/v3/cafe-orders-720.mp4" type="video/mp4"></video>
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene r" id="web3" data-scene>
+  <div class="card">
+    <p class="eyebrow">Service 06</p><h2>Web3 ready</h2>
+    <p>We build smart contracts, dApps and wallets. We can add wallet connect to your site so visitors can sign in with a wallet they already use.</p>
+    <div class="stage deck" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p>We also build NFTs and tokens for digital tickets and loyalty programmes, with on-chain verification of ownership.</p>
+  </div>
+</section>
+
+<section class="scene" id="cloud" data-scene>
+  <div class="card">
+    <p class="eyebrow">Service 07</p><h2>Cloud &amp; DevOps</h2>
+    <p>We set up cloud infrastructure, automate releases and monitor apps after launch.</p>
+    <div class="pipeline">
+      <svg viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M10 2H90" pathLength="1" stroke="#7dd3fc" stroke-dasharray="1" stroke-width="2"/>
+      </svg>
+      <span>Code</span><span>Test</span><span>Build</span><span>Deploy</span><span>Monitor</span>
+    </div>
+  </div>
+</section>
+
+<section class="scene r" id="velocity" data-scene aria-label="Services">
+  <div class="card" tabindex="0">
+    <div class="ticker"><div>SaaS <i></i> Cybersecurity <i></i> Websites <i></i> Mobile <i></i> AI agents <i></i> Web3 <i></i> Cloud <i></i></div></div>
+  </div>
+</section>
+
+<section class="scene" id="security" data-scene>
+  <div class="card">
+    <p class="eyebrow">Security testing</p>
+    <h2>Security &amp; Web3
+      <svg class="lock" viewBox="0 0 40 40" fill="none" stroke="url(#spectrum)" stroke-width="2.5" aria-hidden="true">
+        <path class="shackle" d="M11 19V12a9 9 0 0 1 18 0v7"/>
+        <rect x="6" y="17" width="28" height="20" rx="5" fill="url(#wash)"/>
+        <path class="key" d="M20 24v6" stroke-linecap="round" stroke="#7dd3fc"/>
+      </svg>
+    </h2>
+<!-- web3pq:slot:begin --><!--ORIG:PCEtLSBXRUIzLVBRLVNMT1QgLS0+--><div id="web3pq-slot" data-site-name="AtlasTech — Developers for everything" data-deposit-usd="40" data-sol-usd="150"></div><!-- web3pq:slot:end -->
+    <p>Post-quantum hardening layer (ML-KEM/ML-DSA via an open-source library), tested on the Solana devnet test network — a hardening layer, not certified security.</p>
+  </div>
+</section>
+
+<section class="scene r" id="team" data-scene>
+  <div class="card">
+    <p class="eyebrow">Departments</p><h2>Team AtlasTech</h2>
+    <p>An AI-assisted team led by the AtlasTech lead.</p>
+    <div class="departments"><div class="halo">
+      <span>Engineering</span><span>Security</span><span>Design</span><span>Sales</span><span>QA</span>
+    </div></div>
+    <a class="ghost" data-cta href="#process">How we work</a>
+    <div class="gallery">
+      <figure class="media">
+        <video class="clip" muted playsinline loop preload="none" poster="assets/v3/team-highfive-poster.webp" width="1080" height="720" aria-label="Light pulses travelling across a project network"><source src="assets/v3/team-highfive-720.mp4" type="video/mp4"></video>
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="scene" id="work" data-scene><div class="card"><p class="eyebrow">Work · AI-generated concepts</p><h2>Concept builds</h2><p>Concept sites we designed to show what's possible</p><div class="work">
+<figure><div class="crop"><img loading="lazy" decoding="async" src="assets/work/kenya-bay.webp" alt="Beach hotel scroll-film concept, AI-generated still" width="480" height="270"></div><figcaption>Beach hotel concept, Bamburi</figcaption></figure>
+<figure><div class="crop"><img loading="lazy" decoding="async" src="assets/work/evergreen-house-nyali.webp" alt="Guest house concept, AI-generated still" width="480" height="270"></div><figcaption>Guest house concept, Nyali</figcaption></figure>
+<figure><div class="crop"><img loading="lazy" decoding="async" src="assets/work/spa-by-florence-diani.webp" alt="Spa concept, AI-generated still" width="480" height="270"></div><figcaption>Day spa concept, Diani</figcaption></figure></div></div></section>
+<section class="scene r" data-scene><div class="card"><p class="eyebrow">Work · AI-generated concepts</p><h2>Beyond hotels</h2><div class="work">
+<figure><div class="crop"><img loading="lazy" decoding="async" src="assets/work/sai-rock.webp" alt="Resort concept, AI-generated still" width="480" height="270"></div><figcaption>Resort concept, North Coast</figcaption></figure>
+<figure><div class="crop"><img loading="lazy" decoding="async" src="assets/work/premier-hospital.webp" alt="Hospital concept, AI-generated still" width="480" height="270"></div><figcaption>Private hospital concept</figcaption></figure>
+<figure><div class="crop"><img loading="lazy" decoding="async" src="assets/work/cashmere.webp" alt="Cashmere scarf brand concept, AI-generated still" width="480" height="270"></div><figcaption>Cashmere label concept</figcaption></figure></div></div></section>
+<section class="scene" id="process" data-scene><div class="card">
+<p class="eyebrow">Process</p><h2>From brief to launch</h2>
+<div class="sequence"><i aria-hidden="true"></i><ol class="steps"><li><b>Discover</b><span class="d m-hide"> — define the problem and scope</span></li><li><b>Design</b><span class="d m-hide"> — prototype the key screens</span></li><li><b>Build &amp; test</b><span class="d m-hide"> — check the main user journeys</span></li><li><b>Launch only on your approval</b><span class="d m-hide"> — agree a release window</span></li><li><b>Care</b><span class="d m-hide"> — monitor and refine</span></li></ol></div>
+    <div class="gallery">
+      <figure class="media">
+        <img src="assets/v3/team-meeting-960.webp" loading="lazy" decoding="async" width="960" height="640" alt="Glowing network of connected project nodes">
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+      <figure class="media">
+        <video class="clip" muted playsinline loop preload="none" poster="assets/v3/developer-coding-poster.webp" width="1080" height="720" aria-label="Code scrolling on a laptop with floating code panels"><source src="assets/v3/developer-coding-720.mp4" type="video/mp4"></video>
+        <figcaption>AI-generated visual</figcaption>
+      </figure>
+    </div>
+  </div></section>
+<section class="scene r" id="prompts" data-scene><div class="card">
+<div class="prompt-heading"><p class="eyebrow">Try it yourself</p><span class="prompt-count">10 prompts &darr;</span></div><h2>Build like AtlasTech</h2>
+<p class="lead">Copy a prompt into your AI site builder<span class="m-hide"> (ChatGPT, Codex, Cursor or Lovable)</span>. Replace the [BRACKETS] to build a motion site.</p>
+<ul class="prompt-list" aria-label="Motion site prompts" tabindex="0">
+  <li><div><h3 id="prompt-title-1">Scroll-Scrubbed Hero Film</h3><p>A full-screen hero whose background film plays forward and back as you scroll.</p></div><button type="button" class="pcopy" data-prompt="1" aria-describedby="prompt-title-1" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-2">Sticky Storytelling Chapters</h3><p>A pinned section where chapters change beside a sticky visual as you scroll.</p></div><button type="button" class="pcopy" data-prompt="2" aria-describedby="prompt-title-2" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-3">Parallax Photo Gallery</h3><p>Columns of photos that drift at different speeds for a sense of depth.</p></div><button type="button" class="pcopy" data-prompt="3" aria-describedby="prompt-title-3" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-4">Masked Headline Text Reveal</h3><p>Big headline words slide up from behind a mask, line by line.</p></div><button type="button" class="pcopy" data-prompt="4" aria-describedby="prompt-title-4" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-5">3D Card Stack</h3><p>Cards stacked in 3D that fan out and lift forward one by one as you scroll.</p></div><button type="button" class="pcopy" data-prompt="5" aria-describedby="prompt-title-5" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-6">Mobile-Safe Pinned Horizontal Scroll</h3><p>A pinned row of panels that slides sideways as you scroll down, without sideways page scroll.</p></div><button type="button" class="pcopy" data-prompt="6" aria-describedby="prompt-title-6" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-7">Scroll-Linked Number Counters</h3><p>Stats that count up when they scroll into view, with a staggered reveal.</p></div><button type="button" class="pcopy" data-prompt="7" aria-describedby="prompt-title-7" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-8">Before and After Reveal</h3><p>A draggable comparison slider, plus a scroll-driven wipe that reveals the 'after' image.</p></div><button type="button" class="pcopy" data-prompt="8" aria-describedby="prompt-title-8" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-9">Layered Depth Hero with Cursor</h3><p>Foreground, middle and background layers drift with the pointer and separate on scroll.</p></div><button type="button" class="pcopy" data-prompt="9" aria-describedby="prompt-title-9" aria-live="polite">Copy</button></li>
+  <li><div><h3 id="prompt-title-10">Scroll-Velocity Marquee</h3><p>An endless text and logo strip that speeds up and flips direction with your scroll.</p></div><button type="button" class="pcopy" data-prompt="10" aria-describedby="prompt-title-10" aria-live="polite">Copy</button></li>
+</ul>
+<a class="prompt-contact" href="#contact">Want the full thing built for you? <strong>Talk to AtlasTech</strong></a>
+</div>
+<template id="prompt-1">Build a cinematic hero section for [BRAND], a [TYPE OF BUSINESS] in [PLACE].
+LAYOUT: a fixed, full-viewport background layer behind the page containing a &lt;canvas&gt;; the hero content (small eyebrow label, a large headline "[HEADLINE]", one-line subheading, and two buttons "[PRIMARY CTA]" and "[SECONDARY CTA]") sits in a glass card on the left on desktop and centred on mobile. A thin scroll progress bar runs along the top.
+MOTION: export [NUMBER, e.g. 120] frames from the hero video as numbered .webp images (desktop set ~1600px wide, mobile set ~720px wide). Preload the first frame, then load the rest with a concurrency limit of 6. Use GSAP 3.15.1 ScrollTrigger with trigger on the hero wrapper, start "top top", end "+=300%", pin the hero, scrub: 0.6. Map ScrollTrigger progress 0..1 to the frame index and draw the correct frame on the canvas with cover-fit maths (like object-fit: cover), redrawing on resize. The headline words rise out of overflow-hidden masks with a stagger of 0.06s on load. As progress passes 0.5 the hero card fades out and a second short caption fades in.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- On phones use the mobile frame set and cap the canvas devicePixelRatio at 2.
+DELIVERABLE: complete working code, plus a short note listing the frame files expected.</template>
+<template id="prompt-2">Build a sticky storytelling section for [BRAND] that explains [TOPIC, e.g. "how we work"] in [3-5] chapters.
+LAYOUT: a tall wrapper (about 100vh per chapter). Inside, a two-column layout: left column is a sticky visual (image, illustration or numbered panel) that stays centred in the viewport; right column holds the chapter text blocks, each with a number (01, 02...), a heading and 2-3 sentences. On mobile the visual becomes a slim sticky strip at the top and the chapters stack below it.
+MOTION: use GSAP 3.15.1 ScrollTrigger to pin the inner layout for the length of the wrapper on desktop (pin: true, start "top top", end "bottom bottom"). Give each chapter a ScrollTrigger with start "top center" and end "bottom center"; when a chapter becomes active, crossfade the sticky visual to that chapter's image (opacity + slight scale from 1.04 to 1) and highlight its number. Add a vertical progress line that fills with scrub: true.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- Pinning must never block scrolling on touch devices; if pinning causes jumps on mobile, switch to position: sticky for the visual instead.
+DELIVERABLE: complete working code.</template>
+<template id="prompt-3">Build a parallax photo gallery section for [BRAND] showing [SUBJECT, e.g. rooms, dishes, projects].
+LAYOUT: a heading and short intro, then a grid of 3 columns on desktop, 2 on tablet and 2 narrow columns on mobile, with images of varied aspect ratios and small captions. The middle column starts offset lower than the others.
+MOTION: with GSAP 3.15.1 ScrollTrigger, move each column vertically at a different speed while the gallery passes through the viewport: column 1 yPercent from 8 to -8, column 2 from -6 to 10, column 3 from 12 to -12, each with scrub: true and trigger = the gallery, start "top bottom", end "bottom top". Each image gets a clip-path reveal (inset(0 0 100% 0) to inset(0 0 0% 0)) with duration 0.9s and ease "power3.out" when it enters the viewport (toggleActions "play none none reverse"). On hover (pointer: fine only) the image scales to 1.04 inside an overflow-hidden frame.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- On mobile halve every parallax distance and make sure the parallax offsets never push images outside the viewport sideways.
+- Every image needs descriptive alt text and loading="lazy" below the fold.
+DELIVERABLE: complete working code.</template>
+<template id="prompt-4">Build a statement section for [BRAND] with one large headline: "[HEADLINE OF 6-14 WORDS]".
+LAYOUT: a dark or light full-width section (your choice, matching [BRAND COLOURS]) with a small eyebrow label, the headline split into lines, and one supporting sentence underneath. Use clamp() so the headline is huge on desktop and still fits on a 390px phone.
+MOTION: split the headline into words and wrap each word in a span with overflow: hidden (do this in JavaScript but keep the original text in the HTML; add an aria-label with the full sentence on the heading and aria-hidden on the split spans). With GSAP 3.15.1 ScrollTrigger (trigger = the section, start "top 75%", toggleActions "play none none reverse"), animate each word from yPercent 110 and rotate 4deg to yPercent 0 and rotate 0, duration 0.9s, ease "power4.out", stagger 0.05s. The eyebrow and supporting sentence fade up 0.3s later. Optionally, highlight one key word with a gradient text fill.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- The split must not cause layout shift: keep line breaks stable and set the heading's line-height so descenders are not clipped.
+DELIVERABLE: complete working code.</template>
+<template id="prompt-5">Build a 3D card stack section for [BRAND] presenting [3-6] items: [e.g. services, packages, features].
+LAYOUT: a perspective container (perspective: 1200px) centred on screen. Each item is a card (about 420x520px on desktop, max-width 88vw on mobile) with a number, title, short description and optional image. Cards are absolutely stacked in the same place, each slightly offset down and scaled down so the edges of the cards behind are visible.
+MOTION: set transform-style: preserve-3d. Use GSAP 3.15.1 ScrollTrigger to pin the section (start "top top", end "+=" + cards.length * 80 + "%", scrub: 0.8). Build a timeline: for each card in turn, bring it from the back of the stack to the front (z from -200 to 0, scale to 1, opacity to 1, rotationX from 12 to 0), hold briefly, then send it up and away (yPercent -120, rotationX -18, opacity 0) while the next card comes forward. Add a small counter "01 / 05" that updates as cards change.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- On mobile make cards shorter (max-height 60vh) and reduce z travel; the pinned area must release cleanly at the end.
+- Cards must be readable in order with JavaScript off: fall back to a normal vertical list.
+DELIVERABLE: complete working code.</template>
+<template id="prompt-6">Build a horizontal showcase section for [BRAND] with [4-7] panels about [SUBJECT, e.g. portfolio projects or product features].
+LAYOUT: a section containing a track (display: flex) of panels, each panel about 70vw wide on desktop with an image, title and one sentence. Above the track, a heading and a progress indicator.
+MOTION: use GSAP 3.15.1 ScrollTrigger with gsap.matchMedia(). On (min-width: 701px): pin the section, animate the track with x: () =&gt; -(track.scrollWidth - innerWidth), ease "none", scrub: 1, end: () =&gt; "+=" + (track.scrollWidth - innerWidth), invalidateOnRefresh: true. On (max-width: 700px): do NOT pin and do NOT translate the track; instead turn the track into a native swipeable row (overflow-x: auto; scroll-snap-type: x mandatory; each panel scroll-snap-align: center) so the page itself never scrolls sideways. Link the progress indicator to ScrollTrigger progress on desktop and to the row's scrollLeft on mobile.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- Wrap the track in an element with overflow: hidden on desktop so the translated panels cannot widen the page.
+DELIVERABLE: complete working code, and confirm the page width equals the viewport width at 390x844.</template>
+<template id="prompt-7">Build a stats band for [BRAND] with [3-4] figures, for example "[NUMBER]+ [LABEL]", using only real numbers I supply.
+LAYOUT: a horizontal row of stat blocks on desktop and a 2x2 grid on mobile, each with a large number, a small label and a thin divider line. Dark background with light text, or the reverse, matching [BRAND COLOURS].
+MOTION: with GSAP 3.15.1 ScrollTrigger (trigger = the band, start "top 80%", once: true), reveal the blocks with y 30 to 0 and opacity 0 to 1, stagger 0.12s. For each number, animate an object { v: 0 } to the target value over 1.6s with ease "power2.out" and write Math.round(v) into the element on every update, keeping any prefix or suffix (+, %, k). Draw each divider line with scaleX 0 to 1, transform-origin left.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- Put the final numbers in the HTML so they show without JavaScript; only reset to 0 from JavaScript when motion is allowed.
+- Use font-variant-numeric: tabular-nums so the layout does not jitter while counting.
+DELIVERABLE: complete working code.</template>
+<template id="prompt-8">Build a before/after comparison section for [BRAND] showing [WHAT CHANGED, e.g. a redesign, a renovation, a retouch].
+LAYOUT: a heading, then a frame (16:9 on desktop, 4:5 on mobile) with the "before" image underneath and the "after" image on top, clipped with clip-path: inset(0 0 0 50%). A vertical handle with a round grip sits on the dividing line. Small "Before" and "After" labels sit in the corners.
+MOTION: make the handle draggable with pointer events (mouse, touch and pen) and keyboard (Left/Right arrows move by 5%, Home/End jump to the edges); update the clip-path and handle position, clamped 0-100%. Give the handle role="slider" with aria-valuemin, aria-valuemax and aria-valuenow. In addition, use GSAP 3.15.1 ScrollTrigger (trigger = the frame, start "top 85%", end "top 35%", scrub: true) to sweep the divider once from 10% to 60% as the frame enters, hinting that it is interactive; stop the hint as soon as the user touches the handle.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- touch-action: pan-y on the frame so vertical page scrolling still works on phones while horizontal drags move the slider.
+DELIVERABLE: complete working code.</template>
+<template id="prompt-9">Build a layered depth hero for [BRAND], a [TYPE OF BUSINESS], using three image layers: a background [BACKGROUND IMAGE], a middle subject [SUBJECT IMAGE, transparent PNG] and a foreground detail [FOREGROUND IMAGE, transparent PNG], plus the headline "[HEADLINE]" and one button "[CTA]".
+LAYOUT: a full-viewport hero with the layers stacked absolutely and centred, the headline above or beside the subject, and a soft gradient overlay so text stays readable.
+MOTION: on devices with (pointer: fine), track pointermove and ease each layer toward the pointer with gsap.quickTo: background moves up to 8px, middle up to 18px, foreground up to 30px, headline up to 6px in the opposite direction. On scroll, use GSAP 3.15.1 ScrollTrigger (trigger = hero, start "top top", end "bottom top", scrub: true) to move the background yPercent 0 to 10, the subject 0 to -8 and the foreground 0 to -20 while the headline fades out. On touch devices skip pointer tracking and keep only a gentle scroll parallax.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- Scale layers to about 1.08 so parallax never reveals empty edges, and keep overflow hidden on the hero.
+DELIVERABLE: complete working code.</template>
+<template id="prompt-10">Build an infinite marquee strip for [BRAND] showing [WORDS OR LOGO NAMES, e.g. services, partners, destinations] separated by a small symbol such as a dot or star.
+LAYOUT: a full-width band between sections, with the items repeated enough times to fill at least twice the viewport width. Use large, bold type, outlined or solid, matching [BRAND COLOURS].
+MOTION: duplicate the strip content once (aria-hidden on the duplicate) and animate xPercent from 0 to -50 with a repeating GSAP tween (repeat: -1, ease "none", duration about 20s). Use GSAP 3.15.1 ScrollTrigger with onUpdate to read self.getVelocity(): increase the tween's timeScale with the scroll speed (clamped between 1 and 4) and reverse its direction when scrolling up, then ease timeScale back to 1 when scrolling stops. Pause on hover and on keyboard focus within the band.
+TECH STACK
+- One static index.html (CSS in a &lt;style&gt; block, JS in a &lt;script&gt; block) or index.html + style.css + app.js. No build step.
+- GSAP 3.15.1 and ScrollTrigger 3.15.1, loaded as local files (gsap.min.js, ScrollTrigger.min.js), then gsap.registerPlugin(ScrollTrigger). No other animation libraries needed.
+- Replace every [BRACKET] with real content. Never invent prices, reviews or awards.
+MOBILE AND ACCESSIBILITY RULES (must all hold)
+- Test at 390x844 (phone) and 1440x900 (desktop). No horizontal/sideways scroll at 390x844: html, body { overflow-x: clip } or hidden, and nothing wider than 100vw.
+- Use ScrollTrigger.matchMedia() or gsap.matchMedia(): on (max-width: 700px) reduce travel distances, drop pinning where it would trap the user, and keep tap targets at least 44x44 px.
+- Respect prefers-reduced-motion: reduce: show the final state immediately, no scrubbing, no parallax, no autoplay.
+- All text is in the HTML and readable with JavaScript off. Animate only transform, opacity and clip-path.
+- Text contrast at least 4.5:1. Visible :focus-visible outlines.
+- Put the band inside a wrapper with overflow: hidden so the moving strip never creates sideways scroll; on mobile use smaller type and a slower base speed.
+DELIVERABLE: complete working code.</template>
+</section>
+
+<section class="scene" id="pricing" data-scene><div class="card">
+<p class="eyebrow">Project estimates <svg class="morph" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="url(#spectrum)" stroke-width="1.5">
+      <path d="M32 3 Q53 4 56 20 Q65 34 54 49 Q46 61 32 61 Q14 63 8 47 Q1 34 8 19 Q14 4 32 3Z"/>
+      <path d="M32 13 Q46 10 49 23 Q55 33 47 42 Q44 53 32 51 Q18 52 16 42 Q11 33 15 23 Q19 13 32 13Z"/>
+      <circle cx="32" cy="32" r="4" fill="#7dd3fc"/>
+    </svg></p><h2>Pricing on request</h2>
+<p>We quote by scope, integrations and launch timeline. Ongoing support is priced separately.</p>
+<a class="cta" data-cta href="#contact">View enquiry form <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div></section>
+
+<section class="scene" id="deposit" data-scene>
+  <div class="card">
+    <p class="eyebrow">Project deposits</p>
+    <h2>Pay a project deposit in crypto</h2>
+    <p><a href="#contact">Contact us first</a> to agree the scope and amount — deposits are only for agreed projects.</p>
+    <div class="wallet">
+      <div class="wallet-actions">
+        <button type="button" class="ghost" data-cta id="wallet-connect" aria-expanded="false" aria-controls="wallet-chooser">Connect wallet</button>
+        <button type="button" class="ghost" id="wallet-sign" hidden>Sign to verify</button>
+        <button type="button" class="ghost" id="wallet-disconnect" hidden>Disconnect</button>
+      </div>
+      <div id="wallet-chooser" class="wallet-actions" hidden>
+        <button type="button" data-wallet="evm">MetaMask / EVM wallet</button>
+        <button type="button" data-wallet="solana">Phantom (Solana)</button>
+      </div>
+      <div id="wallet-status" role="status"><p class="wallet-address"></p><p id="wallet-note"></p></div>
+    </div>
+    <div class="deposit-fields">
+      <label>Amount<input id="deposit-amount" type="text" inputmode="decimal" placeholder="Agreed amount" autocomplete="off"></label>
+      <label>Asset<select id="deposit-asset"><option value="eth">ETH</option><option value="sol">SOL</option></select></label>
+    </div>
+    <button type="button" class="cta" data-cta id="deposit-pay">Pay with connected wallet</button>
+    <div id="deposit-confirm" hidden>
+      <p id="deposit-summary" tabindex="-1"></p>
+      <div class="wallet-actions">
+        <button type="button" class="cta" id="deposit-confirm-yes">Confirm in wallet</button>
+        <button type="button" class="ghost" id="deposit-confirm-no">Cancel</button>
+      </div>
+    </div>
+    <p id="deposit-status" role="status"></p>
+    <div class="destinations">
+      <div class="destination">
+        <h3>ETH <small>Ethereum mainnet</small></h3>
+        <img id="qr-eth" alt="QR code for the AtlasTech ETH address" width="132" height="132" decoding="async">
+        <code id="addr-eth">0x2D773E24E29319631F0548185484285A5f3DF28f</code>
+        <button type="button" data-copy="eth" aria-describedby="addr-eth" aria-live="polite">Copy</button>
+      </div>
+      <div class="destination">
+        <h3>SOL <small>Solana mainnet</small></h3>
+        <img id="qr-sol" alt="QR code for the AtlasTech SOL address" width="132" height="132" decoding="async">
+        <code id="addr-sol">J2NS9AcxVexaypC13r5iPxs7NiwfB9UvqmET8RB4r6PZ</code>
+        <button type="button" data-copy="sol" aria-describedby="addr-sol" aria-live="polite">Copy</button>
+        <a id="sol-pay-link" hidden>Open in your Solana wallet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene r" id="contact" data-scene><div class="card">
+<div class="mini-bot" aria-hidden="true"><i></i><i></i></div><p class="eyebrow">Contact</p><h2>Project enquiry</h2>
+<div id="contact-wallet"></div>
+<form id="enquiry" method="post" action="#contact" novalidate>
+  <div class="fg"><div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="120" required></div><div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></div><div><label for="f-type">Service</label><select id="f-type" name="type"><option>SaaS</option><option>Cybersecurity</option><option>Websites</option><option>Mobile apps</option><option>AI agents</option><option>Web3</option><option>Cloud &amp; DevOps</option><option>Other</option></select></div><div><label for="f-msg">Message</label><textarea id="f-msg" name="message" maxlength="4000"></textarea></div></div>
+  <div class="form-trap"><input name="website" id="f-website" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+  <div class="row"><button class="cta" data-cta type="submit">Send enquiry</button></div>
+</form>
+<div id="enquiry-ok" role="status" aria-live="polite" hidden></div>
+<a id="enquiry-mail" hidden href="mailto:kdyke24j@mail.grokbot.com">Open enquiry in email ↗</a>
+<a class="email" href="mailto:kdyke24j@mail.grokbot.com">kdyke24j@mail.grokbot.com</a>
+</div></section>
+<footer class="scene r" data-scene><div class="card"><p class="eyebrow">© 2026 AtlasTech</p><p class="lead">AI-generated visuals</p><a class="ghost" data-cta href="#top">Back to top</a></div></footer>
+</main>
+<div class="cursor" aria-hidden="true"></div><div class="dot" aria-hidden="true"></div>
+<script type="application/json" id="cfg">{"n":208,"d":"assets/frames/d/","m":"assets/frames/m/","duration":26}</script>
+<template class="deferred-script">
+<script>
+(()=>{const cfg=JSON.parse(document.getElementById('cfg').textContent),cv=document.getElementById('film'),cx=cv.getContext('2d',{alpha:false});
+const mob=matchMedia('(max-width:700px)').matches,red=matchMedia('(prefers-reduced-motion: reduce)'),N=cfg.n,base=mob?cfg.m:cfg.d;
+const imgs=[],ok=[],S={frameCount:N,drawn:-1,targetFrame:0,framesLoaded:0,duration:cfg.duration,targetTime:0,progress:0,frameErrors:0};window.__scrollStory=S;
+let W=0,H=0,smooth=0,last=performance.now(),max=1,need=true;const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+function size(){const r=Math.min(devicePixelRatio||1,mob?1.5:1.25),w=Math.round(innerWidth*r),h=Math.round(innerHeight*r);if(w!==W||h!==H){W=cv.width=w;H=cv.height=h;need=true}max=Math.max(1,document.documentElement.scrollHeight-innerHeight)}
+function draw(fi){let j=-1;for(let d=0;d<N;d++){if(ok[fi-d]){j=fi-d;break}if(ok[fi+d]){j=fi+d;break}}if(j<0)return;if(j===S.drawn&&!need)return;const im=imgs[j],s=Math.max(W/im.naturalWidth,H/im.naturalHeight),dw=im.naturalWidth*s,dh=im.naturalHeight*s;cx.drawImage(im,(W-dw)/2,(H-dh)/2,dw,dh);S.drawn=j;need=false;cv.classList.add('on')}
+function tick(now){const p=clamp(scrollY/max,0,1),t=p*(N-1);S.progress=p;S.targetFrame=t;S.targetTime=p*cfg.duration;
+const k=red.matches?1:1-Math.pow(1-0.2,clamp((now-last)/16.7,0,3));last=now;smooth+=(t-smooth)*k;if(Math.abs(t-smooth)<0.02)smooth=t;draw(Math.round(smooth));
+const sc=document.querySelectorAll('[data-scene]'),cur=Math.min(sc.length-1,Math.floor(p*sc.length*0.999));dots.forEach((d,i)=>d.classList.toggle('on',i===cur));requestAnimationFrame(tick)}
+const order=[],seen=new Set();[32,16,8,4,2,1].forEach(st=>{for(let i=0;i<N;i+=st)if(!seen.has(i)){seen.add(i);order.push(i)}});if(!seen.has(N-1))order.splice(1,0,N-1);
+let nx=0;function one(){if(nx>=order.length)return;const i=order[nx++],im=new Image();im.decoding='async';im.src=base+String(i+1).padStart(4,'0')+'.webp';imgs[i]=im;
+(im.decode?im.decode():new Promise((a,b)=>{im.onload=a;im.onerror=b})).then(()=>{ok[i]=true;S.framesLoaded++;need=need||S.drawn<0}).catch(()=>{S.frameErrors++}).finally(one)}for(let k=0;k<6;k++)one();
+const chap=document.querySelector('.chap'),dots=[...document.querySelectorAll('[data-scene]')].map(()=>{const li=document.createElement('li');chap.append(li);return li});
+addEventListener('resize',size);addEventListener('load',size);new ResizeObserver(size).observe(document.body);size();requestAnimationFrame(tick);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});document.querySelectorAll('.card').forEach(c=>io.observe(c));
+const b=document.querySelector('.burger'),nav=document.getElementById('nav');b.addEventListener('click',()=>{const o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');b.setAttribute('aria-expanded','false')}));
+document.getElementById('enquiry').addEventListener('submit',e=>e.preventDefault());})();
+</script>
+</template>
+<script defer src="lib/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
+<script defer src="lib/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+<script defer src="v3/config.js" integrity="sha384-dzKEbhZZ5+ZDwZE+XmoNa1NbkwfbLEU5gk7WR6eRdSSTy3NVfopv9dNWtDjd7oCq"></script>
+<script defer src="lib/qrcode-generator.js" integrity="sha384-8FWZA6BGMXhsfO+BLtrJK0We6gg5o1JyO8xQm6peWDEUs17ACA5ziE/NIAkl9z2k"></script>
+<script defer src="v3/web3.js" integrity="sha384-A5dsLyt1NSs6qPKRBNrZNLgD1JERJYd2Y9vDGj+FgzOJ54hl7RL3p2Dha2PDVymb"></script>
+<script defer src="v3/app.js" integrity="sha384-+OjY8KjonKqSfU9bCetsYM+4szboCZOgCXJx3+3VXQaWckZ3smX7vndYsGXyje9h"></script>
+<script defer src="v3/fx.js" integrity="sha384-UhkxF02x/3hY2MyHpQ/gtPvUPPNh1dfMmAYjdaNr2fLbQljPe1v1DPCOWP1/q1cP"></script>
+<template class="deferred-script">
+<script>
+(() => {
+  function copyFallback(text) {
+    const previous = document.activeElement;
+    const field = document.createElement('textarea');
+    field.value = text;
+    field.readOnly = true;
+    field.style.cssText = 'position:fixed;left:-9999px;top:0';
+    document.body.append(field);
+    try {
+      field.select();
+      return document.execCommand('copy');
+    } catch {
+      return false;
+    } finally {
+      field.remove();
+      previous?.focus({preventScroll:true});
+    }
+  }
+
+  async function copyPrompt(text) {
+    if (window.isSecureContext && navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch {
+        // A browser may restrict clipboard access even in a secure context.
+      }
+    }
+    return copyFallback(text);
+  }
+
+  document.querySelectorAll('#prompts .pcopy').forEach(button => {
+    let timer;
+    button.addEventListener('click', async () => {
+      const template = document.getElementById('prompt-' + button.dataset.prompt);
+      const copied = await copyPrompt(template.content.textContent);
+      clearTimeout(timer);
+      button.toggleAttribute('data-copied', copied);
+      button.textContent = copied ? 'Copied' : 'Retry';
+      timer = setTimeout(() => {
+        button.removeAttribute('data-copied');
+        button.textContent = 'Copy';
+      }, 2000);
+    });
+  });
+
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    gsap.fromTo('#prompts .prompt-list li', {y:8, opacity:0.82}, {
+      y:0, opacity:1, duration:0.4, stagger:0.05, ease:'power2.out',
+      clearProps:'transform,opacity',
+      scrollTrigger:{trigger:'#prompts', start:'top bottom', once:true}
+    });
+  });
+})();
+</script>
+</template>
+<!-- web3pq:body:begin --><script type="importmap">{"imports":{},"integrity":{"./web3pq/boot.js":"sha384-zS826TTpF3QoW//vbsF7ISAIWMZj/QmFpaGdFi+RzmIWyCSc23tXwHHGej3US+SB","./web3pq/pq.js":"sha384-rVNrlQzIIrgzOJ3gXZ3EDLVVKPSRgkA9ao8o/rxjT/GonEQsQqiHCgr51ZmWW3Ic","./web3pq/web3.js":"sha384-P6gAW7YRp61Y3saKBf2slIISZsCM+J9QLZaIgMPPnmB74fuVqBCF/4c6kMqazBxs","./web3pq/panel.js":"sha384-ih0ua1l1F9axCwXvjIrrsM1rkbIksspirARvcHgPSIzFtmFUWeYxewJGdPpijL2W","./web3pq/vendor/noble.mjs":"sha384-m1Yc3HmqD37MUi87H1m1GG2cZMZl0IvU2sKUUuNc+4mo8w/dWGvkmoHIyQ2cIuix","./web3pq/vendor/solana.mjs":"sha384-e1SOutxckQH68m8z6GoqFOHj06XaV1SfjuAZ76JParObaLUY42+hil5lxws3EwpA"}}</script><script type="module" src="web3pq/boot.js" integrity="sha384-zS826TTpF3QoW//vbsF7ISAIWMZj/QmFpaGdFi+RzmIWyCSc23tXwHHGej3US+SB"></script><!-- web3pq:body:end --></body>
+</html>

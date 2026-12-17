@@ -1,0 +1,21 @@
+{
+  "site": "/workspace/atlastech-v5/r3/site",
+  "pages": [
+    "index.html"
+  ],
+  "slotPages": [
+    "index.html(marker x1)"
+  ],
+  "csp": "default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-MYfAtGi0JEi9CtEKI4BDNoaj1xzdtQIg4wF+I9NgXSQ=' 'sha256-mCm6iOnMxrS+Zws5HWzkHjnT+fODFkuYukvjjbBCx6o='; style-src 'self' ; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com https://qxteavtklerhgkgjujsx.supabase.co; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+  "sri": {
+    "./web3pq/boot.js": "sha384-zS826TTpF3QoW//vbsF7ISAIWMZj/QmFpaGdFi+RzmIWyCSc23tXwHHGej3US+SB",
+    "./web3pq/pq.js": "sha384-rVNrlQzIIrgzOJ3gXZ3EDLVVKPSRgkA9ao8o/rxjT/GonEQsQqiHCgr51ZmWW3Ic",
+    "./web3pq/web3.js": "sha384-P6gAW7YRp61Y3saKBf2slIISZsCM+J9QLZaIgMPPnmB74fuVqBCF/4c6kMqazBxs",
+    "./web3pq/panel.js": "sha384-ih0ua1l1F9axCwXvjIrrsM1rkbIksspirARvcHgPSIzFtmFUWeYxewJGdPpijL2W",
+    "./web3pq/vendor/noble.mjs": "sha384-m1Yc3HmqD37MUi87H1m1GG2cZMZl0IvU2sKUUuNc+4mo8w/dWGvkmoHIyQ2cIuix",
+    "./web3pq/vendor/solana.mjs": "sha384-e1SOutxckQH68m8z6GoqFOHj06XaV1SfjuAZ76JParObaLUY42+hil5lxws3EwpA"
+  },
+  "inlineScriptHashes": 4,
+  "styleHashes": 0,
+  "styleAttrHashes": 0
+}

@@ -1,0 +1,42 @@
+{
+  "note": "Pinned local ESM bundles built with esbuild 0.28.2 from the exact npm versions below (installed with --ignore-scripts).",
+  "bundles": {
+    "noble.mjs": {
+      "sha256": "2cd555b1369eb44336acb1fae6088fe92eae23ae4acdd7bcc8fc534e077b2256",
+      "sri": "sha384-m1Yc3HmqD37MUi87H1m1GG2cZMZl0IvU2sKUUuNc+4mo8w/dWGvkmoHIyQ2cIuix",
+      "bytes": 70671
+    },
+    "solana.mjs": {
+      "sha256": "8c3fa3e9dd8117b21517558ba207063aa3d0f3f4fefe118a991293daaf1df57a",
+      "sri": "sha384-e1SOutxckQH68m8z6GoqFOHj06XaV1SfjuAZ76JParObaLUY42+hil5lxws3EwpA",
+      "bytes": 267401
+    }
+  },
+  "packages": {
+    "@noble/post-quantum": {
+      "version": "0.7.1",
+      "resolved": "https://registry.npmjs.org/@noble/post-quantum/-/post-quantum-0.7.1.tgz",
+      "integrity": "sha512-+P9981IiAnVh+rmcubozzVwrEy3XsN/tMhTnvsjV9VDaYpOnNCqWqKo2FLWxbu92YHfjGIlE5XnW175UK+ln+Q=="
+    },
+    "@noble/curves": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmjs.org/@noble/curves/-/curves-2.4.0.tgz",
+      "integrity": "sha512-P4/62zrgfH33CneE3Dn4WhJVA22YUU0eR51wKIan4NVRvwsA0YnPTwWGpNbpuacSujmSFLvyzpyuR30+fbq2Ew=="
+    },
+    "@noble/hashes": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmjs.org/@noble/hashes/-/hashes-2.4.0.tgz",
+      "integrity": "sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA=="
+    },
+    "@noble/ciphers": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmjs.org/@noble/ciphers/-/ciphers-2.4.0.tgz",
+      "integrity": "sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw=="
+    },
+    "@solana/web3.js": {
+      "version": "1.98.4",
+      "resolved": "https://registry.npmjs.org/@solana/web3.js/-/web3.js-1.98.4.tgz",
+      "integrity": "sha512-vv9lfnvjUsRiq//+j5pBdXig0IQdtzA0BRZ3bXEP4KaIyF1CcaydWqgyzQgfZMNIsWNWmG+AUHwPy4AHOD6gpw=="
+    }
+  }
+}

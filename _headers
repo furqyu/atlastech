@@ -1,0 +1,9 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-MYfAtGi0JEi9CtEKI4BDNoaj1xzdtQIg4wF+I9NgXSQ=' 'sha256-mCm6iOnMxrS+Zws5HWzkHjnT+fODFkuYukvjjbBCx6o='; style-src 'self' ; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com https://qxteavtklerhgkgjujsx.supabase.co; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
