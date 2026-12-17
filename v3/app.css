@@ -643,7 +643,8 @@ h1 em {text-shadow:0 0 12px #7dd3fc30}
 .wires path {stroke-dasharray:1}
 .packet {display:none}
 .star-map {text-anchor:middle}
-.star-map text {paint-order:stroke;stroke:#0b1023;stroke-width:10;stroke-linejoin:round}
+/* Halo behind labels drawn with drop-shadows, not a text stroke: iOS Safari can draw SVG text strokes unscaled, which broke these labels on iPhones. */
+.star-map text {stroke:none;filter:drop-shadow(0 0 1.5px #0b1023) drop-shadow(0 0 1.5px #0b1023) drop-shadow(0 0 2.5px #0b1023)}
 .spokes {opacity:.7;stroke:#97cafa}
 .spokes path:nth-child(even) {stroke:#b0bffd}
 .core circle[stroke],.core path[stroke] {stroke:#9fc6fc}
