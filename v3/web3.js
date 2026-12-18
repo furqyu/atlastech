@@ -29,6 +29,7 @@
   }
 
   form.addEventListener('input', clearResult);
+  form.addEventListener('reset', clearResult);
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!form.reportValidity() || submit.disabled) return;
@@ -83,8 +84,7 @@
       form.reset();
       showResult(thanks);
     } catch {
-      const text = ['AtlasTech enquiry — ' + project_type + ' — ' + name,
-        'Name: ' + name, 'Email: ' + email, 'Service: ' + project_type, '', message || ''].join('\n');
+      const text = ['AtlasTech enquiry', 'Name: ' + name, 'Email: ' + email, 'Service: ' + project_type, '', message].join('\r\n');
       whatsapp.href = ATLAS_CFG.whatsapp + '?text=' + encodeURIComponent(text);
       showResult("We couldn't send it automatically — please continue on WhatsApp.");
       whatsapp.hidden = false;

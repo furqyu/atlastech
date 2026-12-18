@@ -1,7 +1,7 @@
 // web3-pq-kit · panel.js — plain-words "Security" badge + panel for visitors.
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 export const LAYERS = [
-  ['Secure connection', 'Your browser connects to this site over HTTPS. Hosts that support it can also use the post-quantum key exchange X25519MLKEM768 on that connection.'],
+  ['Secure connection', 'Your browser talks to this site over HTTPS. Where the hosting company supports it (for example Vercel or Cloudflare), that connection also uses a post-quantum key exchange called X25519MLKEM768. That part comes from the host, not from this page.'],
   ['Your form is locked before it leaves', 'Booking and contact details are encrypted inside your browser using two locks at once: ML-KEM-768 (a new post-quantum standard, FIPS 203) and X25519 (a proven classic one). Someone would need to break both to read it.'],
   ['Signed receipts', 'Each request gets a receipt signed with ML-DSA-65 (post-quantum signatures, FIPS 204). You can check the signature right here, and any change to the receipt makes the check fail.'],
   ['Strict browser rules', 'A Content Security Policy only lets this site\'s own checked scripts run, and every script file carries a fingerprint (SRI), so a swapped file is refused.'],

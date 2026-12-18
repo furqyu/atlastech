@@ -31,9 +31,9 @@ async function main() {
   if (!slot) { state.mounted = true; return; }
 
   const site = slot.dataset.siteName || document.title || location.host;
-  const root = el('section', 'w3pq'); root.setAttribute('aria-label', 'Post-quantum protection and Solana devnet wallet testing');
+  const root = el('section', 'w3pq'); root.setAttribute('aria-label', 'Web3 and post-quantum security sandbox');
   const head = el('div', 'w3pq-head');
-  head.append(el('span', 'w3pq-badge', 'Solana devnet · test tokens only'), el('h3', 'w3pq-title', 'Post-quantum protection'));
+  head.append(el('span', 'w3pq-badge', 'Sandbox · Solana devnet · no real money'), el('h3', 'w3pq-title', 'Secure booking (Web3 + post-quantum sandbox)'));
   root.append(head);
 
   // ---- PQ: encrypt form payload + signed receipt
@@ -59,7 +59,7 @@ async function main() {
 
   const form = findForm(slot);
   if (form && state.pq) {
-    pqBox.append(el('p', 'w3pq-note', 'Enquiry details are sealed in your browser with ML-KEM-768 and X25519 before they are processed.'));
+    pqBox.append(el('p', 'w3pq-note', 'When you send the form above, its details are encrypted in your browser first. Sandbox: nothing leaves your browser.'));
     form.addEventListener('submit', async (e) => {
       const endpoint = slot.dataset.pqEndpoint;
       const action = form.getAttribute('action');
@@ -75,7 +75,7 @@ async function main() {
     const f = el('form', 'w3pq-form'); f.id = 'w3pq-enquiry';
     const name = el('input'); name.name = 'name'; name.placeholder = 'Your name'; name.required = true; name.autocomplete = 'name';
     const msg = el('textarea'); msg.name = 'message'; msg.placeholder = 'Your enquiry'; msg.required = true; msg.rows = 2;
-    const sub = el('button', 'w3pq-btn w3pq-primary', 'Encrypt & send'); sub.type = 'submit';
+    const sub = el('button', 'w3pq-btn w3pq-primary', 'Encrypt & send (sandbox)'); sub.type = 'submit';
     const l1 = el('label', null, 'Name'); l1.append(name); const l2 = el('label', null, 'Message'); l2.append(msg);
     f.append(l1, l2, sub);
     f.addEventListener('submit', async (e) => { e.preventDefault(); try { await protect(Object.fromEntries(new FormData(f).entries())); } catch (err) { state.errors.push('pq:' + err.message); log(pqOut, 'Could not encrypt: ' + err.message, 'err'); } });

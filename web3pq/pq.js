@@ -2,7 +2,7 @@
 // Hybrid KEM: X-Wing = ML-KEM-768 (FIPS 203) + X25519, via @noble/post-quantum (pinned, vendored).
 // Payload encryption: HKDF-SHA256 -> AES-256-GCM (WebCrypto). Receipts: ML-DSA-65 (FIPS 204).
 // HONEST LABEL: @noble/post-quantum is open source but NOT formally audited. This is a demo
-// hardening layer, not certified security. Post-quantum TLS (X25519MLKEM768) comes from the
+// hardening layer. Post-quantum TLS (X25519MLKEM768) comes from the
 // host/CDN (e.g. Vercel, Cloudflare), never from this page.
 import { ml_kem768_x25519, ml_dsa65, sha256, hkdf, randomBytes } from './vendor/noble.mjs';
 
