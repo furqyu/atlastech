@@ -1,7 +1,7 @@
 // web3-pq-kit · panel.js — plain-words "Security" badge + panel for visitors.
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 export const LAYERS = [
-  ['Secure connection', 'Your browser talks to this site over HTTPS. Where the hosting company supports it (for example Vercel or Cloudflare), that connection also uses a post-quantum key exchange called X25519MLKEM768. That part comes from the host, not from this page.'],
+  ['Secure connection', 'Your browser connects to this site over HTTPS. Hosts that support it can also use the post-quantum key exchange X25519MLKEM768 on that connection.'],
   ['Your form is locked before it leaves', 'Booking and contact details are encrypted inside your browser using two locks at once: ML-KEM-768 (a new post-quantum standard, FIPS 203) and X25519 (a proven classic one). Someone would need to break both to read it.'],
   ['Signed receipts', 'Each request gets a receipt signed with ML-DSA-65 (post-quantum signatures, FIPS 204). You can check the signature right here, and any change to the receipt makes the check fail.'],
   ['Strict browser rules', 'A Content Security Policy only lets this site\'s own checked scripts run, and every script file carries a fingerprint (SRI), so a swapped file is refused.'],
@@ -25,9 +25,9 @@ export function mountSecurityPanel(status = {}) {
   dlg.append(ol);
   const st = el('p', 'w3pq-status', 'In this page now: ' + (status.pq ? 'form encryption ready (ML-KEM-768 + X25519)' : 'form encryption unavailable') + ' · ' + (status.wallet ? 'wallet found' : 'no wallet (optional)') + ' · Solana devnet only.');
   dlg.append(st);
-  dlg.append(el('p', 'w3pq-honest', 'Honest note: this is a hardening layer, not certified security. It uses the open-source @noble/post-quantum library, which has not been formally audited. No website can promise it can never be broken.'));
+  dlg.append(el('p', 'w3pq-honest', 'Post-quantum cryptography powered by NIST-standardised ML-KEM (FIPS 203) and ML-DSA (FIPS 204) via @noble/post-quantum, built to harden modern web and Web3 applications against harvest-now, decrypt-later threats. Transport encryption is enforced over HTTPS, with Solana devnet used for interactive wallet testing.'));
   const close = el('button', 'w3pq-btn', 'Close'); close.type = 'button'; close.addEventListener('click', () => dlg.close());
-  const demo = el('button', 'w3pq-btn w3pq-primary', 'Try the secure booking sandbox'); demo.type = 'button'; demo.id = 'w3pq-sec-demo'; demo.hidden = true;
+  const demo = el('button', 'w3pq-btn w3pq-primary', 'Open wallet testing'); demo.type = 'button'; demo.id = 'w3pq-sec-demo'; demo.hidden = true;
   demo.addEventListener('click', () => { if (typeof globalThis.w3pqOpenDemo === 'function') globalThis.w3pqOpenDemo(); });
   const acts = el('div', 'w3pq-row'); acts.append(demo, close); dlg.append(acts);
   btn.addEventListener('click', () => (dlg.open ? dlg.close() : dlg.showModal()));
