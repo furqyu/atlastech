@@ -320,13 +320,14 @@ textarea {min-height:64px;resize:vertical}
 /* Keep the native vertical drag target with a simple painted corner. */
 textarea::-webkit-resizer {border:5px solid transparent;border-right-color:#8da1bb;border-bottom-color:#8da1bb}
 #enquiry-ok {border-left:2px solid var(--acc);margin:14px 0 4px;padding-left:12px;font-size:14px;color:var(--ink)}
-#enquiry-mail,.email {display:inline-block;color:var(--acc);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
-.email {margin-top:10px;font-size:13px}
+#contact .whatsapp {display:flex;width:fit-content;max-width:100%;margin-top:12px}
+.whatsapp-phone {display:block;width:fit-content;margin-top:8px;font-size:13px;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+#enquiry-whatsapp {display:inline-block;margin-top:8px;color:var(--acc);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .form-trap {position:absolute;left:-10000px;width:1px;height:1px;contain:strict;overflow:clip}
 :is(#deposit,#contact) [hidden] {display:none}
 :is(#deposit,#contact) button:disabled {cursor:wait}
 :is(#deposit,#contact) ::placeholder {color:var(--mut);opacity:1}
-#enquiry-mail:not([hidden]) {display:block;width:fit-content}
+#enquiry-whatsapp:not([hidden]) {display:block;width:fit-content}
 
 /* Keep the review, network and destination together within the scrollable card. */
 #deposit .card {padding:20px 22px;font-size:14px;scroll-padding-block:12px}
@@ -503,7 +504,8 @@ textarea::-webkit-resizer {border:5px solid transparent;border-right-color:#8da1
   .prompt-contact {margin-top:8px}
   .prompt-contact strong {display:block}
   #contact .eyebrow {margin-bottom:4px}
-  #contact .email {margin-top:4px;font-size:12px}
+  #contact .whatsapp {margin-top:6px}
+  #contact .whatsapp-phone {margin-top:4px;font-size:12px}
   #contact .card {padding-block:9px}
   #enquiry-ok {font-size:13px}
   #contact h2 {margin-bottom:2px}

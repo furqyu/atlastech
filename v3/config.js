@@ -5,5 +5,5 @@ window.ATLAS_CFG = Object.freeze({
   table: 'atlastech_enquiries',
   eth: '0x2D773E24E29319631F0548185484285A5f3DF28f',
   sol: 'J2NS9AcxVexaypC13r5iPxs7NiwfB9UvqmET8RB4r6PZ',
-  mail: 'kdyke24j@mail.grokbot.com'
+  whatsapp: 'https://wa.me/212606010241'
 });

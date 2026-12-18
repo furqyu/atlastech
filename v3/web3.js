@@ -12,14 +12,14 @@
   const submit = form.querySelector('[type="submit"]');
   const fields = form.querySelectorAll('input,select,textarea');
   const result = byId('enquiry-ok');
-  const mail = byId('enquiry-mail');
+  const whatsapp = byId('enquiry-whatsapp');
   const thanks = "Thanks — your enquiry has been received. We'll reply by email.";
   let nextSend = 0;
   try { nextSend = Number(sessionStorage.getItem('atlas.nextSend')) || 0; } catch {}
 
   function clearResult() {
-    result.hidden = mail.hidden = true;
-    mail.href = 'mailto:' + ATLAS_CFG.mail;
+    result.hidden = whatsapp.hidden = true;
+    whatsapp.href = ATLAS_CFG.whatsapp;
   }
 
   function showResult(text) {
@@ -83,14 +83,13 @@
       form.reset();
       showResult(thanks);
     } catch {
-      const subject = 'AtlasTech enquiry — ' + project_type + ' — ' + name;
-      const body = ['Name: ' + name, 'Email: ' + email, 'Service: ' + project_type, '', message].join('\r\n');
-      mail.href = 'mailto:' + ATLAS_CFG.mail + '?subject=' + encodeURIComponent(subject) +
-        '&body=' + encodeURIComponent(body);
-      showResult("We couldn't send it automatically — please use the email link below.");
-      mail.hidden = false;
-      mail.focus({ preventScroll: true });
-      reveal(mail);
+      const text = ['AtlasTech enquiry — ' + project_type + ' — ' + name,
+        'Name: ' + name, 'Email: ' + email, 'Service: ' + project_type, '', message || ''].join('\n');
+      whatsapp.href = ATLAS_CFG.whatsapp + '?text=' + encodeURIComponent(text);
+      showResult("We couldn't send it automatically — please continue on WhatsApp.");
+      whatsapp.hidden = false;
+      whatsapp.focus({ preventScroll: true });
+      reveal(whatsapp);
     } finally {
       clearTimeout(timeout);
       fields.forEach(field => { field.disabled = false; });

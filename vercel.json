@@ -79,7 +79,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-MYfAtGi0JEi9CtEKI4BDNoaj1xzdtQIg4wF+I9NgXSQ=' 'sha256-mCm6iOnMxrS+Zws5HWzkHjnT+fODFkuYukvjjbBCx6o='; style-src 'self' ; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com https://qxteavtklerhgkgjujsx.supabase.co; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-7BhoxC0NDsgV2ijN9WIuaesDH2YUHuNCo1XLQ7MrDo0=' 'sha256-k1L4OvDSUdAgT+BWD3dSq+JWr/0YAcOnbI4LapWwkOc=' 'sha256-MYfAtGi0JEi9CtEKI4BDNoaj1xzdtQIg4wF+I9NgXSQ=' 'sha256-iGd6HR95WBO0kAy2oDUP4iWE+X5VoDHNoebD01BlD8k='; style-src 'self' ; img-src 'self' data: blob: https:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' https://api.devnet.solana.com https://qxteavtklerhgkgjujsx.supabase.co; frame-src 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; frame-ancestors 'none'"
         },
         {
           "key": "Strict-Transport-Security",
